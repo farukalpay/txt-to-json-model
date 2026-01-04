@@ -1,0 +1,186 @@
+Model: stories110M.bin
+Prompt: Extract the story information into valid JSON format. Story: Once upon a time there was a 10 year old frog named Ozan who loved to jump. He was 150 cm tall and very green.
+Loading model: stories110M.bin
+Backend: Accelerate Framework (BLAS)
+DEBUG: Loading Draft Model...
+Config: dim=512, hidden=1376, heads=8, kv_heads=8, layers=8
+Config: dim=512, hidden=1376, heads=8, kv_heads=8, layers=8
+Using BlockQ8 weights directly (mmap)...
+DEBUG: Draft Model OK
+DEBUG: Loading Target Model...
+Config: dim=768, hidden=2048, heads=12, kv_heads=12, layers=12
+Config: dim=768, hidden=2048, heads=12, kv_heads=12, layers=12
+Using BlockQ8 weights directly (mmap)...
+DEBUG: Target Model OK
+DEBUG: Loading Tokenizer...
+DEBUG: Tokenizer OK - vocab_size=32000
+Models loaded.
+Target config: dim=768, layers=12, heads=12, vocab=32000, seq=1024
+Draft config: seq=1024. Target config: seq=1024.
+
+=== ATTEMPT 1/3 ===
+DEBUG: Initializing state...
+DEBUG: State init OK - token_parents.size=356
+DEBUG: Building GrammarSampler for 32000 tokens...
+Building GrammarFSM for 32000 tokens...
+DEBUG: GrammarSampler OK
+DEBUG: Encoding prompt: 'Extract the story information into valid JSON format. Story: Once upon a time there was a 10 year old frog named Ozan who loved to jump. He was 150 cm tall and very green.'
+DEBUG: Encoded 47 tokens
+DEBUG: Semantic Extraction Result:
+  - ['age'] => 10
+  - ['height'] => "150 cm"
+  - ['name'] => "Ozan"
+Prefilling prompt (47 tokens)...
+DEBUG: Prefill [0/47] tok=1 pos=0
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [1/47] tok=18126 pos=1
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [2/47] tok=312 pos=2
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [3/47] tok=278 pos=3
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [4/47] tok=5828 pos=4
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [5/47] tok=2472 pos=5
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [6/47] tok=964 pos=6
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [7/47] tok=2854 pos=7
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [8/47] tok=4663 pos=8
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [9/47] tok=3402 pos=9
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [10/47] tok=29889 pos=10
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [11/47] tok=13740 pos=11
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [12/47] tok=29901 pos=12
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [13/47] tok=9038 pos=13
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [14/47] tok=2501 pos=14
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [15/47] tok=263 pos=15
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [16/47] tok=931 pos=16
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [17/47] tok=727 pos=17
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [18/47] tok=471 pos=18
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [19/47] tok=263 pos=19
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [20/47] tok=29871 pos=20
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [21/47] tok=29896 pos=21
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [22/47] tok=29900 pos=22
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [23/47] tok=1629 pos=23
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [24/47] tok=2030 pos=24
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [25/47] tok=14671 pos=25
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [26/47] tok=29887 pos=26
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [27/47] tok=4257 pos=27
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [28/47] tok=438 pos=28
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [29/47] tok=24912 pos=29
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [30/47] tok=1058 pos=30
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [31/47] tok=18012 pos=31
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [32/47] tok=304 pos=32
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [33/47] tok=12500 pos=33
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [34/47] tok=29889 pos=34
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [35/47] tok=940 pos=35
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [36/47] tok=471 pos=36
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [37/47] tok=29871 pos=37
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [38/47] tok=29896 pos=38
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [39/47] tok=29945 pos=39
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [40/47] tok=29900 pos=40
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [41/47] tok=7477 pos=41
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [42/47] tok=15655 pos=42
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [43/47] tok=322 pos=43
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [44/47] tok=1407 pos=44
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [45/47] tok=7933 pos=45
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill [46/47] tok=29889 pos=46
+DEBUG:   -> target.forward()
+DEBUG:   -> draft.forward()
+DEBUG: Prefill loop COMPLETE
+DEBUG: Post-prefill: token=29889 sem_pos=46 kv_head=47 slot=46
+DEBUG: '{' token id = 29912
+DEBUG: Seeding '{' at pos=47 slot=47
+DEBUG:   -> target.forward() for '{'
+DEBUG:   -> draft.forward() for '{'
+DEBUG: '{' seeded OK - new state: sem_pos=47 kv_head=48 slot=47
+<s>{DEBUG: Starting generation loop - max_seq=256
+[32m         [0m         [31m         [0m[31m               [0m[32m"[0mheight[32m"[0m[31m [0m[32m:"[0m1[32m5[0m0[31m cm[0m[32m"[0m,[31m               [0m[31m         [0m[32m"[0mdescription[32m"[0m[32m:"[0mO[31mO[0m[32mO[0mO[32mO[0ma[32ma[0mzan[31mO[0m[31mO[0m[32mO[0mO[31mO[0m[31mO[0m[32ma[0m0[31mzan[0m[31mz[0m[31mn[0m[31m,[[0m[31m],[[0m[31m*,[0m[31m\,[0m[31m\"[0m[31m\,[0m[31m)$,[0m[31m\,[0m[31m'),[0m[31m,'[0m[31m@"[0m[32m,[0m           [32m         [0m         [32m         [0m"[31mti[0m[32mtl[0me[32m":"[0m0[31mzan[0m[31m0[0m[31mzan[0m[31m0[0m[31mzan[0m[31mn[0m[32mz[0mn[31m0[0m[31mzan[0m[31mzan[0m[31mzan[0m[32m1[0m0[31mO[0m[31mO[0m[31mO[0m[31mO[0m[31m],[[0m[31m '"[0m[32m [0m         [32m,[0m"[32ma[0mg[32me[0m"[31m       [0m[31m       [0m[32m:"[0m1[32m0[0mn[32mz[0ma[31mzan[0m[32ma[0ma[31m0[0m[32ma[0mz[32ma[0m1[31ma[0m[31m0[0m[31mn[0m[31mz[0m[31mO[0m[32mO[0m],[[31m'),[0m[31m {"[0m[31m           [0m[32m,[0m               [32m"[0msum[32mm[0ma[32mr[0my[32m"[0m [31m[0m[31m         [0m[31m:{[0m[32m"[0mheight[32m"[0m         [32m:[0m "[32m1[0m5[32m0[0m cm[32m"[0m,[31m               [0m[32m         [0m"[31msummary[0m[32m"[0m:"[31ma[0m[31mO[0m[31mzan[0m[32m5[0mzan[31mzan[0m[31mn[0m[31m0[0m[31mO[0m[32mO[0mO[32mO[0mO[32mO[0mn[31mO[0m[31mn[0m[31mO[0m[31mO[0m[31m],[[0m[31m)"[0m[32m,[0m"[31mdescription[0m[32m"[0m [31m       [0m[32m:"[0mz[31mO[0m[31mO[0m[31mO[0m[31mn[0m[31m0[0m[32ma[0ma[32ma[0ma[31mn[0m[31mzan[0m[31mzan[0m[31mzan[0m[31mz[0m[32ma[0ma[32ma[0m5[31m)"[0m[32m,[0m       [32m         [0m           [32m"[0mn[32ma[0mm[32me[0m"
+
+Generated 256 tokens in 5210 ms (49.14 tok/s)
+Draft Acceptance Rate: 0.42 (61 / 146)

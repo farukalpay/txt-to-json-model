@@ -1,0 +1,3 @@
+
+<s>
+<|im_start|>systemYou are a helpful assistant that extracts data into JSON.<|im_end|><|im_start|>userExtract metadata from this story:"Bob is a 20 year old builder, 180cm tall."<|im_end|><|im_start|>assistant{"name":"Bob","age": 20,"height":"180 cm"}<|im_end|><|im_start|>userExtract the story information into valid JSON format. Story: Once upon a time there was a 10 year old frog named Ozan who loved to jump. He was 150 cm tall and very green.<|im_end|><|im_start|>assistant{"height":"150 cm" ,"age":1055551888500011000,"name":"Ozan","title":"azaaaaaaaaaaaaaaaa,","summary":"az5551100010001108,","des
